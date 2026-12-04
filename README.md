@@ -1,6 +1,6 @@
 # Hi, I'm Barry van den Berg
 
-I build web applications with PHP and Laravel (inluding Filament and Livewire), and also work with C# alot. I know enough about Python, though i prefer not to use it too much
+I build web applications with PHP and Laravel (inluding Filament and Livewire), and also work with C# alot. I know some things about Python, but prefer to not use it too often.
 
 ## Main projects
 
